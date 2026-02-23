@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">lab2mob</string>
+
+    <string name="btn_previous">Назад</string>
+    <string name="btn_next">Вперёд</string>
+    <string name="content_description_artwork">Изображение произведения искусства</string>
+
+    <string name="img1_title">Крик</string>
+    <string name="img1_author">Эдвард Мунк</string>
+    <string name="img1_year">1893</string>
+
+    <string name="img2_title">Постоянство памяти</string>
+    <string name="img2_author">Сальвадор Дали</string>
+    <string name="img2_year">1931</string>
+
+    <string name="img3_title">Ночной дозор</string>
+    <string name="img3_author">Рембрандт</string>
+    <string name="img3_year">1642</string>
+
+    <string name="img4_title">Завтрак гребцов</string>
+    <string name="img4_author">Пьер-Огюст Ренуар</string>
+    <string name="img4_year">1881</string>
+</resources>

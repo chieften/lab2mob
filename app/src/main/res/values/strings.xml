@@ -1,3 +1,22 @@
 <resources>
-    <string name="app_name">labs2mob</string>
+    <string name="app_name">lab2mob</string>
+    <string name="btn_previous">Previous</string>
+    <string name="btn_next">Next</string>
+    <string name="content_description_artwork">Artwork image</string>
+
+    <string name="img1_title">The Scream</string>
+    <string name="img1_author">Edvard Munch</string>
+    <string name="img1_year">1893</string>
+
+    <string name="img2_title">The Persistence of Memory</string>
+    <string name="img2_author">Salvador Dalí</string>
+    <string name="img2_year">1931</string>
+
+    <string name="img3_title">The Night Watch</string>
+    <string name="img3_author">Rembrandt</string>
+    <string name="img3_year">1642</string>
+
+    <string name="img4_title">Luncheon of the Boating Party</string>
+    <string name="img4_author">Pierre-Auguste Renoir</string>
+    <string name="img4_year">1881</string>
 </resources>
